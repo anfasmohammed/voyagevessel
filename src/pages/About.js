@@ -195,7 +195,7 @@ const About = () => {
     </section>
 
     {/* <!-- Call to Action --> */}
-    <section class="py-16 bg-blue-500 text-white">
+    <section class="py-16 bg-blue-600 text-white">
         <div class="max-w-4xl mx-auto text-center px-4">
             <h2 class="text-3xl md:text-4xl font-heading font-bold mb-6">Ready to Set Sail?</h2>
             <p class="text-xl mb-10 max-w-2xl mx-auto">Join the thousands of satisfied customers who've experienced the Voyage Vessels difference.</p>
